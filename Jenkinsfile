@@ -5,7 +5,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/KethineniBhavya/aws-jenkins.git'
+                git branch: 'main', url: 'https://github.com/Gourav7568/jenkins-aws.git'
             }
         }
 
